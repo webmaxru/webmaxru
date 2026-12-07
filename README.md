@@ -1,45 +1,44 @@
-# I'm Maxim Salnikov
+<img src="./assets/profile-banner.svg" alt="Maxim Salnikov — AI developer tools, the web, and community" width="100%">
 
-<div align="left">
-    <img
-      src="https://img.shields.io/static/v1?style=flat-square&color=ffffff&&labelColor=ffffff&label=Followers:&message=%20"
-      alt="Followers"
-    />
-  
-  <a href="https://twitter.com/webmaxru">
-    <img
-      src="https://img.shields.io/twitter/follow/webmaxru?label=Twitter&logo=twitter&style=flat-square&color=0072b1&logoColor=ffffff"
-      alt="Twitter"
-    />
-  </a>
-  <a href="https://linkedin.com/in/webmax">
-    <img
-      src="https://img.shields.io/static/v1?logo=linkedin&style=flat-square&color=0072b1&label=LinkedIn&message=18K"
-      alt="LinkedIn"
-    />
-  </a>
-    <a href="https://github.com/webmax">
-    <img
-      src="https://img.shields.io/github/followers/webmaxru?logo=github&style=flat-square&color=0072b1&label=GitHub"
-      alt="LinkedIn"
-    />
-  </a>
+Hi, I'm **Maxim** — an Oslo-based AI Dev Tools & Platforms Solution Engineer at Microsoft, web developer, speaker, and community organizer. With over two decades in development, I enjoy exploring how AI, cloud, and the web fit together, building practical tools, and sharing what I learn with developers.
 
-  <a href="https://api.daily.dev/get?r=webmaxru" target="_blank">
-    <img
-      width="256"
-      align="right"
-      src="https://raw.githubusercontent.com/webmaxru/webmaxru/devcard/devcard.svg"
-    />
-  </a>
-</div>
+I'm open to **open-source collaborations**. If you're working on AI developer tools, the agent-ready web, or browser APIs, let's connect.
 
-Maxim Salnikov is an Oslo-based cloud and tech community geek. He is a webdev maestro who builds apps since the end of the last century and shares his extensive web platform experience by speaking & training at developer events around the world. Daytime, Maxim is boosting cloud skills at the country scale by leading developer engagement in Microsoft Norway. In the evenings, you'll find him organizing the country's main web & mobile meetups, and two full-scale tech conferences.
+[Projects & experiments](https://salnikov.no/) · [Speaking & workshops](https://sessionize.com/maxim-salnikov/) · [LinkedIn](https://linkedin.com/in/webmax) · [X / Twitter](https://twitter.com/webmaxru) · [Email](mailto:salnikov@gmail.com)
 
-- 💼 I work as a Developer Engagement Lead at Microsoft
-- 🎤 I'm an active technical speaker and trainer https://sessionize.com/maxim-salnikov/
-- 💬 Ask me about Cloud & Progressive Web Apps
-- 📫 How to reach me: https://twitter.com/webmaxru
-- 😄 Pronouns: he/him 
+**Google Developer Expert in Web Technologies** · He/him · Oslo, Norway
 
-![Metrics](https://metrics.lecoq.io/webmaxru?template=classic&achievements=1&notable=1&stars=1&stars.limit=4&achievements.threshold=C&achievements.secrets=true&achievements.display=detailed&achievements.limit=0&notable.repositories=false&config.timezone=Europe%2FOslo)
+### What I'm exploring
+
+<table>
+<tr>
+<td width="33%" valign="top"><strong>AI developer tools</strong><br>Agents, GitHub Copilot, and practical resources for building with AI.</td>
+<td width="33%" valign="top"><strong>The web platform</strong><br>WebMCP, browser AI, and progressive web apps.</td>
+<td width="33%" valign="top"><strong>Developer community</strong><br>Talks, workshops, meetups, and conferences that bring people together.</td>
+</tr>
+</table>
+
+### Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/webmaxru/webmcp-book"><strong>Tools, Not Clicks</strong></a><br>A book on building agent-ready websites with WebMCP, with <a href="https://github.com/webmaxru/webmcp-book-demos">companion demos</a>.</td>
+<td width="50%" valign="top"><a href="https://github.com/webmaxru/web-ai-agent-skills"><strong>Web AI Agent Skills</strong></a><br>Agent skills for modern browser AI APIs, WebMCP, and WebNN.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/webmaxru/awesome-microsoft-agent-framework"><strong>Awesome Microsoft Agent Framework</strong></a><br>A curated collection of resources for the Microsoft Agent Framework.</td>
+<td width="50%" valign="top"><a href="https://github.com/webmaxru/agent-ready-check"><strong>Agent-ready check</strong></a><br>Tools for checking how ready a website is for AI agents.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/webmaxru/qravn"><strong>QRavn</strong></a><br>Offline-first QR link checks before opening a link. <a href="https://qravn.isainative.dev">Try it</a>.</td>
+<td width="50%" valign="top"><a href="https://github.com/webmaxru/bpm-counter"><strong>BPM Counter</strong></a><br>A real-time BPM counter for DJs and producers. <a href="https://bpmtech.no">Try it</a>.</td>
+</tr>
+</table>
+
+More apps, tools, and experiments at [salnikov.no](https://salnikov.no/).
+
+### Community & speaking
+
+I speak and teach at developer events, and help organize communities and conferences including [Mobile Era](https://github.com/mobileera), [ngVikings](https://github.com/ngVikings), [PWA Summit](https://github.com/PWA-Summit), and the [Prompt Engineering Conference](https://github.com/Prompt-Engineering-Conference).
+
+Explore my [talks and workshops](https://sessionize.com/maxim-salnikov/) or [get in touch](mailto:salnikov@gmail.com) about an open-source collaboration.
